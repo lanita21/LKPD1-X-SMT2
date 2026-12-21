@@ -29,6 +29,7 @@ include'koneksi.php';
             <td> <?php echo $baris['username']; ?> </td>
             <td> <?php echo $baris['role']; ?> </td>
             <td>
+                <a href="edit_user.php?id=<?php echo $baris['id_user']; ?>">Edit</a>
                 <a href="hapus.php?id=<?php echo $baris ['id_user']; ?>"
                 onclick="return confirm('Yakin ingin menghapus data ini?')">Hapus</a>
             </td>
